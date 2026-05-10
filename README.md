@@ -1,16 +1,89 @@
-# React + Vite
+# Hack2Skill Hackathon Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive hackathon landing page built with **React 19** and **Vite**. The site showcases all the key information participants need — from registration and eligibility to challenges, rewards, and the event schedule.
 
-Currently, two official plugins are available:
+## Live Sections
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Section | Description |
+|---|---|
+| **Navbar** | Sticky navigation with smooth scroll links |
+| **Hero** | Full-screen banner with tagline and visuals |
+| **About** | Hackathon overview with live countdown timer |
+| **Eligibility** | Who can participate |
+| **Process** | Step-by-step participation guide |
+| **Challenges** | Problem statements and tracks |
+| **Why Participate** | Benefits and highlights |
+| **Schedule / Timeline** | Key dates and milestones |
+| **Rewards** | Prizes and recognition |
+| **Image Collage** | Event gallery |
+| **FAQ** | Frequently asked questions |
+| **Footer** | Links and contact info |
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React 19](https://react.dev/)
+- [Vite 8](https://vite.dev/)
+- Plain CSS (per-component stylesheets)
+- ESLint with `eslint-plugin-react-hooks` and `eslint-plugin-react-refresh`
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js ≥ 18
+- npm ≥ 9
+
+### Install & Run
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server starts at `http://localhost:5173` with Hot Module Replacement enabled.
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+Output is placed in the `dist/` folder.
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+### Lint
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── About/
+│   ├── Challenges/
+│   ├── Eligibility/
+│   ├── FAQ/
+│   ├── Footer/
+│   ├── Hero/
+│   ├── ImageCollage/
+│   ├── Navbar/
+│   ├── Process/
+│   ├── Rewards/
+│   ├── ScheduleTimeline/
+│   └── WhyParticipate/
+├── assets/
+├── App.jsx
+├── App.css
+├── main.jsx
+└── index.css
+```
+
+Each component lives in its own folder alongside its CSS file, keeping styles scoped and easy to maintain.
