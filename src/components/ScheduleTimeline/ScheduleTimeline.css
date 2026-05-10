@@ -1,0 +1,130 @@
+.schedule-timeline {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  overflow: hidden;
+}
+
+.timeline-main-title {
+  color: #4b0082;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+  margin-bottom: 4rem;
+}
+
+.timeline-slider {
+  width: 100%;
+  overflow-x: auto;
+  cursor: grab;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 2rem;
+}
+
+.timeline-slider.active {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+}
+
+.timeline-slider::-webkit-scrollbar {
+  display: none;
+}
+.timeline-slider {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.timeline-track-container {
+  position: relative;
+  min-width: max-content;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+.timeline-track-line {
+  position: absolute;
+  top: 130px; /* Align with the segments */
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: rgba(138, 43, 226, 0.3);
+  z-index: 1;
+}
+
+.timeline-track {
+  display: inline-flex;
+  gap: 0; /* Elements sit right next to each other to form a continuous line */
+}
+
+.timeline-item {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  scroll-snap-align: start;
+  position: relative;
+  z-index: 2;
+  padding-right: 1rem;
+}
+
+.timeline-item-title {
+  color: #554477;
+  font-size: 0.95rem;
+  font-weight: 600;
+  min-height: 50px;
+  margin-bottom: 1.5rem;
+  white-space: pre-line;
+  line-height: 1.4;
+}
+
+.timeline-item-title.active-title {
+  color: var(--accent-color);
+}
+
+.timeline-segment {
+  width: 100%;
+  height: 6px;
+  background-color: transparent;
+  border-radius: 3px;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 3;
+}
+
+.timeline-segment.active-segment {
+  background-color: var(--accent-color);
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.6);
+}
+
+/* Base line under all items */
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: 70px;
+  left: 0;
+  right: 1rem; /* match padding-right */
+  height: 2px;
+  background: rgba(138, 43, 226, 0.4);
+  z-index: 1;
+}
+
+/* Hide the base line for active segment since it has a thick one */
+.timeline-item:has(.active-segment)::after {
+  display: none;
+}
+
+.timeline-item-date {
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .timeline-item {
+    width: 280px;
+  }
+}

@@ -1,0 +1,177 @@
+.why-participate {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  padding: 4rem 0;
+  background: var(--bg-color);
+  overflow: hidden;
+}
+
+.why-title {
+  color: #4b0082;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 20;
+}
+
+.why-content-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.perk-column {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  flex: 1;
+  z-index: 2;
+}
+
+.perk-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.left .perk-row {
+  justify-content: flex-end;
+}
+
+.right .perk-row {
+  justify-content: flex-start;
+}
+
+.perk-card {
+  background: var(--panel-bg);
+  padding: 2.5rem 3rem;
+  width: 100%;
+  max-width: 450px;
+}
+
+.left .perk-card {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.right .perk-card {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.right-align {
+  text-align: right;
+}
+
+.left-align {
+  text-align: left;
+}
+
+.perk-small-box {
+  width: 40px;
+  height: 40px;
+  background: var(--panel-bg);
+  border-radius: 2px;
+}
+
+.perk-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #fff;
+}
+
+.perk-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #fff;
+  opacity: 0.9;
+}
+
+/* Astronaut and Rings */
+.astronaut-container {
+  position: relative;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 500px;
+  flex-shrink: 0;
+}
+
+.astronaut-image {
+  width: 100%;
+  max-width: 300px;
+  z-index: 10;
+  animation: float 6s ease-in-out infinite;
+  filter: drop-shadow(0 0 30px rgba(0, 0, 0, 0.8));
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(2deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+.rings-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px;
+  height: 800px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 1px solid rgba(75, 0, 130, 0.4);
+}
+
+.ring-1 { width: 300px; height: 300px; }
+.ring-2 { width: 450px; height: 450px; }
+.ring-3 { width: 600px; height: 600px; }
+.ring-4 { width: 750px; height: 750px; }
+.ring-5 { width: 900px; height: 900px; }
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .perk-card {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .why-content-wrapper {
+    flex-direction: column;
+  }
+  .perk-column {
+    width: 100%;
+    align-items: center;
+  }
+  .perk-row {
+    flex-direction: column;
+    justify-content: center !important;
+  }
+  .left .perk-card, .right .perk-card {
+    border-radius: 4px;
+    text-align: center;
+  }
+  .perk-small-box {
+    display: none;
+  }
+  .astronaut-container {
+    order: -1;
+    margin-bottom: 2rem;
+  }
+}

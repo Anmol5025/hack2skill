@@ -1,0 +1,63 @@
+.rewards-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.rewards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.reward-card {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.reward-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(138, 43, 226, 0.4);
+}
+
+.reward-card.highlight {
+  background: linear-gradient(145deg, rgba(138, 43, 226, 0.15), transparent);
+  border: 1px solid rgba(138, 43, 226, 0.3);
+}
+
+.reward-card.highlight:hover {
+  background: linear-gradient(145deg, rgba(138, 43, 226, 0.25), transparent);
+}
+
+.reward-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.reward-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.reward-desc {
+  font-size: 0.95rem;
+  color: #a0a0a0;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .rewards-container {
+    grid-template-columns: 1fr;
+  }
+}

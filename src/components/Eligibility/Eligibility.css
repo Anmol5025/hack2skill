@@ -1,0 +1,76 @@
+.eligibility-section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.small-label {
+  display: block;
+  color: var(--accent-color);
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.eligibility-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.el-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(138, 43, 226, 0.2);
+  border-radius: 12px;
+  padding: 2.5rem 1.5rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.el-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-color);
+  background: rgba(138, 43, 226, 0.05);
+}
+
+.el-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 10px rgba(138, 43, 226, 0.5));
+}
+
+.el-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.el-desc {
+  font-size: 0.95rem;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+.eligibility-note {
+  font-size: 0.9rem;
+  color: #ff6b6b;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .eligibility-cards {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
